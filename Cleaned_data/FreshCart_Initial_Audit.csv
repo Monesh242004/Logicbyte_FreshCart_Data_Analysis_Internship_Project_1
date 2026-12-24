@@ -1,0 +1,13 @@
+Column,Data_Type,Missing_Values,Unique_Values
+order_id,object,0,2600
+order_date,object,0,898
+customer_id,object,0,853
+customer_name,object,0,330
+city,object,0,25
+category,object,0,33
+product_name,object,0,36
+quantity,float64,23,6
+unit_price,object,0,96
+discount_pct,float64,508,7
+payment_mode,object,0,13
+delivery_status,object,0,3
