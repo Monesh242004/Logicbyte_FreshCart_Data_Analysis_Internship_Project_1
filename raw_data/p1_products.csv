@@ -1,0 +1,37 @@
+product_id,product_name,category,cost_price
+P101,Bananas 1 dozen,Fruits & Vegetables,42
+P102,Apples 1 kg,Fruits & Vegetables,128
+P103,Onions 1 kg,Fruits & Vegetables,31
+P104,Tomatoes 1 kg,Fruits & Vegetables,25
+P105,Potatoes 1 kg,Fruits & Vegetables,24
+P106,Spinach bunch,Fruits & Vegetables,14
+P107,Milk 1 L,Dairy,54
+P108,Paneer 200 g,Dairy,74
+P109,Curd 400 g,Dairy,35
+P110,Butter 100 g,Dairy,50
+P111,Cheese slices 200 g,Dairy,112
+P112,Brown bread 400 g,Bakery,36
+P113,Pav 6 pcs,Bakery,22
+P114,Cookies 300 g,Bakery,82
+P115,Cake rusk 200 g,Bakery,48
+P116,Cold drink 2 L,Beverages,78
+P117,Green tea 25 bags,Beverages,104
+P118,Instant coffee 100 g,Beverages,226
+P119,Fruit juice 1 L,Beverages,92
+P120,Potato chips 150 g,Snacks,37
+P121,Namkeen 400 g,Snacks,80
+P122,Dark chocolate 100 g,Snacks,96
+P123,Peanuts 500 g,Snacks,108
+P124,Detergent 1 kg,Household,170
+P125,Dishwash gel 500 ml,Household,88
+P126,Floor cleaner 1 L,Household,152
+P127,Garbage bags 30 pcs,Household,58
+P128,Shampoo 340 ml,Personal Care,190
+P129,Toothpaste 150 g,Personal Care,80
+P130,Soap pack of 4,Personal Care,134
+P131,Face wash 100 ml,Personal Care,108
+P132,Basmati rice 5 kg,Staples,560
+P133,Atta 10 kg,Staples,430
+P134,Toor dal 1 kg,Staples,140
+P135,Sunflower oil 1 L,Staples,138
+P136,Sugar 1 kg,Staples,44
